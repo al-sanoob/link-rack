@@ -1,0 +1,17 @@
+<div class="link-list">
+  @for (link of links(); track link.id) {
+    <mat-card class="link-card">
+      <div class="link-header">
+        <a [href]="link.url" target="_blank">{{ link.title }}</a>
+        <span class="collection">{{ link.collection }}</span>
+      </div>
+      <div class="tags">
+        <mat-chip-list>
+          @for (tag of link.tags; track tag) {
+            <mat-chip>{{ tag }}</mat-chip>
+          }
+        </mat-chip-list>
+      </div>
+    </mat-card>
+  }
+</div>

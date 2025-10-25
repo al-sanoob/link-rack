@@ -1,0 +1,11 @@
+<mat-card>
+  <h3>Collections</h3>
+  <mat-nav-list>
+    @for (col of collections; track col.id) {
+      <mat-list-item>
+        <mat-icon matListIcon>folder</mat-icon>
+        {{ col.name }}
+      </mat-list-item>
+    }
+  </mat-nav-list>
+</mat-card>

@@ -1,0 +1,25 @@
+<mat-card class="add-link-card">
+  <form class="add-link-form">
+    <mat-form-field appearance="outline">
+      <mat-label>Title</mat-label>
+      <input matInput [(ngModel)]="title" />
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+      <mat-label>URL</mat-label>
+      <input matInput [(ngModel)]="url" />
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+      <mat-label>Collection</mat-label>
+      <input matInput [(ngModel)]="collection" />
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+      <mat-label>Tags (comma separated)</mat-label>
+      <input matInput [(ngModel)]="tags" />
+    </mat-form-field>
+
+    <button mat-raised-button color="primary" (click)="add()">Add Link</button>
+  </form>
+</mat-card>

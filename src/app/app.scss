@@ -1,0 +1,19 @@
+.layout {
+  display: flex;
+  height: calc(100vh - 64px); // subtract toolbar height
+}
+
+.sidebar {
+  width: 280px;
+  background-color: #f4f5f7;
+  border-right: 1px solid #ddd;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+.main {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  background: #f6f7fb;
+}

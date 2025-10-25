@@ -1,0 +1,32 @@
+.link-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 12px;
+}
+
+.link-card {
+  padding: 12px;
+}
+
+.link-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  margin-bottom: 6px;
+
+  a {
+    text-decoration: none;
+    color: #1976d2;
+  }
+
+  .collection {
+    font-size: 13px;
+    color: #555;
+  }
+}
+
+.tags {
+  mat-chip {
+    margin-right: 4px;
+  }
+}
